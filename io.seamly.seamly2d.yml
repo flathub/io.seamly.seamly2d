@@ -73,8 +73,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/FashionFreedom/Seamly2D.git
-        tag: v2026.11.30.131
-        commit: 4082392c8257a51790a61213fec1307ab2e50147
+        tag: v2026.12.7.131
+        commit: 3cbb4a2c12bacb4821c8c993becd036dbb89331e
         x-checker-data:
           type: json
           url: https://api.github.com/repos/FashionFreedom/Seamly2D/releases/latest
