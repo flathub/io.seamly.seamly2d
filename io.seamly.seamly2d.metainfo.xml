@@ -40,9 +40,13 @@
         <color type="primary" scheme_preference="dark">#ab95df</color>
     </branding>
     <releases>
+        <release version="v2026.12.26.331" date="2026-12-26">
+            <url type="details">https://github.com/FashionFreedom/Seamly2D/releases/tag/v2026.12.26.331</url>
+            <description></description>
+        </release>
         <release version="v2026.12.21.434" date="2026-12-21">
             <url type="details">https://github.com/FashionFreedom/Seamly2D/releases/tag/v2026.12.21.434</url>
-            <description></description>
+            <description/>
         </release>
         <release version="v2026.12.14.136" date="2026-12-14">
             <url type="details">https://github.com/FashionFreedom/Seamly2D/releases/tag/v2026.12.14.136</url>
